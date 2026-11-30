@@ -23,6 +23,8 @@ modules:
         - plymouth-graphics-libs
         - plymouth-system-theme
         - systemd-container
+        - fuse
+        - fuse3
         
         # firmware
         - linux-firmware
@@ -133,11 +135,13 @@ modules:
         - bluedevil
         - plasma-browser-integration
 
-        # userspace / monitoring / containers
+        # userspace / monitoring / containers / etc
         - distrobox
         - htop
         - lm_sensors
         - nvtop
+        - google-noto-fonts-all
+        
 
   - type: dnf
     install:
