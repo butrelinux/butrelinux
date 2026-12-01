@@ -54,6 +54,7 @@ modules:
         - realtek-firmware
         - tiwilink-firmware
         - uhd-firmware
+        - steam-devices
 
         # audio / multimedia infrastructure
         - pipewire
