@@ -27,7 +27,7 @@ jobs:
           - ml-nvidia.yml
           - hyperscale.yml
           - hyperscale-nvidia.yml
-          - live.yml
+
           
     steps:
       - name: Build Custom Image

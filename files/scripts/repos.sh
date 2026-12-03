@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+grep -q '^tsflags=nodocs' /etc/dnf/dnf.conf || echo 'tsflags=nodocs' >> /etc/dnf/dnf.conf
 dnf config-manager --set-disabled crb
 cat > /etc/yum.repos.d/compose.repo <<'EOF'
 [baseos-compose]
@@ -26,6 +27,7 @@ repo_gpgcheck=0
 enabled=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-centosofficial-SHA256
 EOF
+
 dnf install -y epel-release
 dnf clean all
 dnf makecache
