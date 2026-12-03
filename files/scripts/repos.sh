@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-dnf config-manager --set-enabled crb
-dnf install -y epel-release
+set -euo pipefail
+dnf config-manager --set-disabled crb
 cat > /etc/yum.repos.d/compose.repo <<'EOF'
 [baseos-compose]
 name=CentOS Stream - BaseOS - Compose
@@ -17,4 +17,16 @@ gpgcheck=1
 repo_gpgcheck=0
 enabled=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-centosofficial-SHA256
+
+[crb-compose]
+name=CentOS Stream - CRB - Compose
+baseurl=https://composes.stream.centos.org/stream-10/production/latest-CentOS-Stream/compose/CRB/$basearch/os
+gpgcheck=1
+repo_gpgcheck=0
+enabled=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-centosofficial-SHA256
 EOF
+dnf install -y epel-release
+dnf clean all
+dnf makecache
+dnf distro-sync -y
