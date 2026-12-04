@@ -14,7 +14,6 @@ modules:
         - rpm-ostree-countme.timer
         - rpcbind.service
         - rpcbind.socket
-        - system-flatpak-setup.timer
         - bootc-fetch-apply-updates.service
         - bootc-fetch-apply-updates.timer
 

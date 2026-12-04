@@ -12,4 +12,17 @@ modules:
     source: ghcr.io/butrelinux/modules
     variant: live
   
+  - type: default-flatpaks
+    configurations:
+      - scope: user
+        repo:
+          title: Flathub (user)
+      - scope: system
+        repo:
+          title: Flathub (system)
+        repo: https://tunaos.org/flatpak/tuna-os.flatpakrepo
+        install:
+          - org.tunaos.InstallerKde
+        
+
   - from-file: lite/end.yml
