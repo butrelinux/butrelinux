@@ -25,7 +25,7 @@ modules:
           title: Tuna OS
         install:
           - org.tunaos.InstallerKde
-        scope: user
+      - scope: user
         repo:
           url: https://dl.flathub.org/repo/flathub.flatpakrepo
           name: flathub
