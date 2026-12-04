@@ -1,8 +1,8 @@
 # Image test results
 
-Workflow run: [#105](https://github.com/butrelinux/butrelinux/actions/runs/47233347154)
+Workflow run: [#110](https://github.com/butrelinux/butrelinux/actions/runs/47246320136)
 
-Overall matrix result: **success**
+Overall matrix result: **cancelled**
 
 | Variant | Build | Tests |
 |---|---|---|
@@ -12,7 +12,7 @@ Overall matrix result: **success**
 | ml | success | success |
 | ml-nvidia | success | success |
 | hyperscale | success | success |
-| hyperscale-nvidia | success | success |
+| hyperscale-nvidia | skipped | skipped |
 
 ---
 
@@ -106,18 +106,7 @@ Overall matrix result: **success**
 
 ### hyperscale-nvidia
 
-```
-# Image test report
-
-| Property | Value |
-|---|---|
-| OS | butrelinux |
-| Kernel | `Linux 7.1.3-0.hs1.hsk.el10.x86_64` |
-| systemd | running |
-| KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
-| NVIDIA driver | 620.85.02 |
-```
+System report unavailable.
 
 ---
 
