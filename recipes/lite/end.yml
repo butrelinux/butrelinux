@@ -4,9 +4,6 @@ modules:
     system:
       enabled:
         - sddm.service
-        - tuned.service
-        - tuned-ppd.service
-        - earlyoom.service
         - NetworkManager.service
         - usr-share-sddm-faces.mount
         - usr-share-sddm-themes.mount
