@@ -26,4 +26,8 @@ modules:
       - amdgpu.ppfeaturemask=0xffffffff
       - split_lock_detect=off
 
+  - type: script
+    scripts:
+      - strip.sh
+
   - type: signing

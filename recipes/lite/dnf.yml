@@ -1,14 +1,8 @@
 modules:
   - type: dnf
-    remove:
-      packages:
-        - rhc
-        - insights-client
-        - insights-core
-        - subscription-manager
-  - type: dnf
     install:
       install-weak-deps: false
+      allow-erasing: true
       packages:
         # core system
         - earlyoom
@@ -51,3 +45,18 @@ modules:
         # essential installer utilities
         - konsole
         - dolphin
+
+  - type: dnf
+    remove:
+      packages:
+        - rhc
+        - insights-client
+        - insights-core
+        - subscription-manager
+        - glibc-all-langpacks
+        - uhd-firmware
+        - mlxsw_spectrum-firmware
+        - mrvlprestera-firmware
+        - openblas-serial
+        - vlc-libs
+        - qt6-qtwebengine
