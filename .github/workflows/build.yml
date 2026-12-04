@@ -1,4 +1,4 @@
-name: bluebuild
+name: build
 on:
   schedule:
     - cron:

@@ -3,7 +3,7 @@ name: Build and test images
 
 on:
   workflow_run:
-    workflows: ["bluebuild"]
+    workflows: ["build", "build-live"]
     types:
       - completed
     branches:

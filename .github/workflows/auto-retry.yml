@@ -2,7 +2,7 @@ name: Auto Retry Failed Jobs
 
 on:
   workflow_run:
-    workflows: ["bluebuild", "Build and test images"]
+    workflows: ["build","build-live", "Build and test images"]
     types:
       - completed
 
