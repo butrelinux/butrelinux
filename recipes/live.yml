@@ -12,14 +12,23 @@ modules:
     source: ghcr.io/butrelinux/modules
     variant: live
   
+  - type: containerfile
+    snippets:
+      - RUN set -eux; \
+        flatpak remote-add \
+          --system \
+          --if-not-exists \
+          flathub \
+          https://dl.flathub.org/repo/flathub.flatpakrepo; \
+        flatpak remote-add \
+          --system \
+          --if-not-exists \
+          tuna-os \
+          https://tunaos.org/flatpak/tuna-os.flatpakrepo
+
   - type: default-flatpaks
     configurations:
-      - scope: user
-        repo:
-          title: Flathub (user)
       - scope: system
-        repo:
-          title: Flathub (system)
         repo: https://tunaos.org/flatpak/tuna-os.flatpakrepo
         install:
           - org.tunaos.InstallerKde
