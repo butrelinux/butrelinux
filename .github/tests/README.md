@@ -1,6 +1,6 @@
 # Image test results
 
-Workflow run: [#104](https://github.com/butrelinux/butrelinux/actions/runs/47226117526)
+Workflow run: [#105](https://github.com/butrelinux/butrelinux/actions/runs/47233347154)
 
 Overall matrix result: **success**
 
@@ -84,7 +84,7 @@ Overall matrix result: **success**
 |---|---|
 | OS | butrelinux |
 | Kernel | `Linux 7.3.7-1.el10.elrepo.x86_64` |
-| systemd | degraded |
+| systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
 | Mesa | 26.1.1-2.el10 |
 | NVIDIA driver | 620.85.02 |
