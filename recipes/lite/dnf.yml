@@ -46,6 +46,10 @@ modules:
         - konsole
         - dolphin
 
+  - type: containerfile
+    snippets:
+      - RUN dnf swap -y centos-backgrounds f45-backgrounds-kde
+      
   - type: dnf
     remove:
       packages:
