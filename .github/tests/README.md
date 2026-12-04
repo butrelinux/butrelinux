@@ -1,6 +1,6 @@
 # Image test results
 
-Workflow run: [#100](https://github.com/butrelinux/butrelinux/actions/runs/46876387995)
+Workflow run: [#105](https://github.com/butrelinux/butrelinux/actions/runs/47233347154)
 
 Overall matrix result: **success**
 
@@ -26,7 +26,7 @@ Overall matrix result: **success**
 | Property | Value |
 |---|---|
 | OS | butrelinux |
-| Kernel | `Linux 6.12.0-284.el10.x86_64` |
+| Kernel | `Linux 6.12.0-290.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
 | Mesa | 26.1.1-2.el10 |
