@@ -19,6 +19,7 @@ modules:
           url: https://dl.flathub.org/repo/flathub.flatpakrepo
           name: flathub
           title: Flathub (System)
+      - scope: system
         repo: 
           url: https://tunaos.org/flatpak/tuna-os.flatpakrepo
           name: tuna-os
