@@ -1,6 +1,6 @@
 # Image test results
 
-Workflow run: [#124](https://github.com/butrelinux/butrelinux/actions/runs/47363399528)
+Workflow run: [#125](https://github.com/butrelinux/butrelinux/actions/runs/47616549863)
 
 Overall matrix result: **success**
 
@@ -26,10 +26,10 @@ Overall matrix result: **success**
 | Property | Value |
 |---|---|
 | OS | butrelinux |
-| Kernel | `Linux 6.12.0-290.el10.x86_64` |
+| Kernel | `Linux 6.12.0-292.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 ```
 
 ### lto
@@ -43,7 +43,7 @@ Overall matrix result: **success**
 | Kernel | `Linux 7.3.7-2.cachyos1.lto.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 ```
 
 ### lto-nvidia
@@ -57,7 +57,7 @@ Overall matrix result: **success**
 | Kernel | `Linux 7.3.7-2.cachyos1.lto.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 | NVIDIA driver | 620.85.02 |
 ```
 
@@ -72,7 +72,7 @@ Overall matrix result: **success**
 | Kernel | `Linux 7.3.7-1.el10.elrepo.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 ```
 
 ### ml-nvidia
@@ -86,7 +86,7 @@ Overall matrix result: **success**
 | Kernel | `Linux 7.3.7-1.el10.elrepo.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 | NVIDIA driver | 620.85.02 |
 ```
 
@@ -101,7 +101,7 @@ Overall matrix result: **success**
 | Kernel | `Linux 7.1.3-0.hs1.hsk.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 ```
 
 ### hyperscale-nvidia
@@ -115,7 +115,7 @@ Overall matrix result: **success**
 | Kernel | `Linux 7.1.3-0.hs1.hsk.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-1.el10_4 |
-| Mesa | 26.1.1-2.el10 |
+| Mesa | 26.3.1-1.el10 |
 | NVIDIA driver | 620.85.02 |
 ```
 
