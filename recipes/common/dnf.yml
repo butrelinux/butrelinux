@@ -144,8 +144,10 @@ modules:
         - google-noto-fonts-all
         - google-noto-sans-cjk-vf-fonts
 
-        
-
+  - type: containerfile
+    snippets:
+      - RUN dnf swap -y centos-backgrounds f45-backgrounds-kde
+      
   - type: dnf
     install:
       install-weak-deps: false
