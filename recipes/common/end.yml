@@ -34,9 +34,5 @@ modules:
 
   - type: clean-repos
     source: ghcr.io/butrelinux/modules
-  
-  - type: script
-    scripts:
-      - strip.sh
 
   - type: signing
