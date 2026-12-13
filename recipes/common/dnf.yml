@@ -9,6 +9,7 @@ modules:
         - subscription-manager
   - type: dnf
     install:
+      allow-erasing: true
       packages:
         # core system
         - earlyoom
@@ -151,6 +152,7 @@ modules:
   - type: dnf
     install:
       install-weak-deps: false
+      allow-erasing: true
       packages:
         - plasma-discover
         - plasma-discover-flatpak
