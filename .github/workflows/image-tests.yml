@@ -449,9 +449,7 @@ jobs:
                   fence = "`" * max(3, longest + 1)
 
                   lines.extend([
-                      fence,
                       content,
-                      fence,
                   ])
               else:
                   lines.append("System report unavailable.")
