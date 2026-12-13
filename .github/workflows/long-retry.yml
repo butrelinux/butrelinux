@@ -1,0 +1,50 @@
+
+name: daily retry
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: daily-retry
+  cancel-in-progress: false
+
+jobs:
+  retry-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check latest build workflow run
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          response="$(gh api \
+            "repos/${GITHUB_REPOSITORY}/actions/workflows/build.yml/runs?branch=main&per_page=1")"
+
+          status="$(jq -r '.workflow_runs[0].status // "none"' <<< "$response")"
+          conclusion="$(jq -r '.workflow_runs[0].conclusion // "none"' <<< "$response")"
+
+          echo "Latest build: status=$status conclusion=$conclusion"
+
+          if [[ "$status" == "completed" && "$conclusion" == "failure" ]]; then
+            echo "should_retry=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_retry=false" >> "$GITHUB_OUTPUT"
+            echo "No failed build to retry."
+          fi
+
+      - name: Dispatch fresh build
+        if: steps.latest.outputs.should_retry == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          echo "Latest build failed.  Dispatching fresh build."
+          gh workflow run build.yml --ref main
