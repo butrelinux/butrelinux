@@ -46,5 +46,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          echo "Latest build failed.  Dispatching fresh build."
-          gh workflow run build.yml --ref main
+          echo "Latest build failed. Dispatching fresh build."
+
+          gh api \
+            --method POST \
+            "repos/${GITHUB_REPOSITORY}/actions/workflows/build.yml/dispatches" \
+            -f ref=main
