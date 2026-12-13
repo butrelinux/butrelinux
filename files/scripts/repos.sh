@@ -28,7 +28,7 @@ enabled=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-centosofficial-SHA256
 EOF
 
-dnf install -y epel-release
 dnf clean all
 dnf makecache
 dnf distro-sync -y
+dnf install -y epel-release
