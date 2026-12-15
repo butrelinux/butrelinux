@@ -2,7 +2,7 @@ name: daily retry
 
 on:
   schedule:
-    - cron: '34 12 * * *'
+    - cron: '22 13 * * *'
   workflow_dispatch:
 
 permissions:
