@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 grep -q '^tsflags=nodocs' /etc/dnf/dnf.conf || echo 'tsflags=nodocs' >> /etc/dnf/dnf.conf
-dnf config-manager --set-disabled baseos appstream crb
+# dnf config-manager --set-disabled baseos appstream crb
 cat > /etc/yum.repos.d/compose.repo <<'EOF'
 [baseos-compose]
 name=CentOS Stream - BaseOS - Compose
