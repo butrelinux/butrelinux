@@ -132,7 +132,7 @@ modules:
         - krdc
         - krfb
         - kio-admin
-        - okular
+        - koko
         - spectacle
         - bluedevil
         - plasma-browser-integration
