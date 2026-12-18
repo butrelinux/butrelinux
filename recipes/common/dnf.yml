@@ -142,6 +142,7 @@ modules:
         - htop
         - lm_sensors
         - nvtop
+        - amdsmi
         - google-noto-fonts-all
         - google-noto-sans-cjk-vf-fonts
 
