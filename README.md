@@ -35,7 +35,7 @@ sudo bootc switch --enforce-container-sigpolicy ghcr.io/butrelinux/<variant>:lat
 | ghcr.io/butrelinux/hyperscale:latest        	| this tracks the hyperscale SIG kernel.  <br>if you don't know whether you need this, you don't                                 	|
 | ghcr.io/butrelinux/hyperscale-nvidia:latest 	| same as above, plus nvidia.  wild how that works                                                                               	|
 
-there's also the lab image.  you probably don't want that.  `ghcr.io/butrelinux/lab:latest` is worth trying in a vm though, if you're into that sort of thing.  the files at https://github.com/butrelinux/local-test can help you with that.  
+there's also the lab image and the in-progress live image.  you probably don't want those.  `ghcr.io/butrelinux/lab:latest` or `ghcr.io/butrelinux/live:latest` is worth trying in a vm though, if you're into that sort of thing.  the files at https://github.com/butrelinux/local-test can help you with that.  
 
 ### verification
 
