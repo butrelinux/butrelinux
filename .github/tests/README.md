@@ -1,6 +1,6 @@
 # Image test results
 
-Workflow run: [#146](https://github.com/butrelinux/butrelinux/actions/runs/50073518231)
+Workflow run: [#147](https://github.com/butrelinux/butrelinux/actions/runs/50574285744)
 
 Overall matrix result: **success**
 
@@ -25,7 +25,7 @@ Overall matrix result: **success**
 | Property | Value |
 |---|---|
 | OS | butrelinux |
-| Kernel | `Linux 6.12.0-297.el10.x86_64` |
+| Kernel | `Linux 6.12.0-298.el10.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-2.el10_4 |
 | Mesa | 26.3.1-1.el10 |
@@ -62,7 +62,7 @@ Overall matrix result: **success**
 | Property | Value |
 |---|---|
 | OS | butrelinux |
-| Kernel | `Linux 7.3.9-1.el10.elrepo.x86_64` |
+| Kernel | `Linux 7.3.10-1.el10.elrepo.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-2.el10_4 |
 | Mesa | 26.3.1-1.el10 |
@@ -74,7 +74,7 @@ Overall matrix result: **success**
 | Property | Value |
 |---|---|
 | OS | butrelinux |
-| Kernel | `Linux 7.3.9-1.el10.elrepo.x86_64` |
+| Kernel | `Linux 7.3.10-1.el10.elrepo.x86_64` |
 | systemd | running |
 | KDE Plasma | 6.7.5-2.el10_4 |
 | Mesa | 26.3.1-1.el10 |
