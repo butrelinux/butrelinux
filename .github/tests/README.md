@@ -1,6 +1,6 @@
 # Image test results
 
-Workflow run: [#148](https://github.com/butrelinux/butrelinux/actions/runs/52053175263)
+Workflow run: [#149](https://github.com/butrelinux/butrelinux/actions/runs/52912090653)
 
 Overall matrix result: **success**
 
